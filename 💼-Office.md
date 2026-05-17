@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="/Assets/office.jpg"/>
+  <img alt="Microsoft 365" src="https://github.com/user-attachments/assets/151e3ac4-2ce1-467e-9fe6-99dab6436967" />
 </p>
 
 # 🖥️ Office 2016 Professional Plus
 
-A robust alternative to the buggy 365 mess - a classic Microsoft Office suite still supported on the latest Windows builds.
+A robust alternative to the buggy 365 mess - a classic Microsoft Office suite still supported on the latest Windows builds
 
 - Offline-first approach
 - Say no to subscription scam
