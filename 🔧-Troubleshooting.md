@@ -1,6 +1,7 @@
 # 👓 Blurry text in legacy apps
 
-- Find executable file location
+- Find app's executable location
+- Right click:
 <br>➤ *Properties*
 <br>➤ *Compatibility*
 <br>➤ *change High DPI settings*
@@ -8,7 +9,7 @@
 
 # 📁 Missing icons in Explorer
 
-- Command Prompt (as administrator):
+- **Command Prompt** *(as administrator):*
 
 ```
 cd %homepath%\AppData\Local\Microsoft\Windows\Explorer
